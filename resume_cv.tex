@@ -34,9 +34,9 @@
 }
 
 \usepackage{titlesec}
-\titlespacing{\section}{0pt}{*4}{*1}
-\titlespacing{\subsection}{0pt}{*3}{*0}
-\titlespacing{\subsubsection}{0pt}{*0}{*0}
+\titlespacing{\section}{0pt}{*1}{*1}
+\titlespacing{\subsection}{0pt}{*1}{*0}
+\titlespacing{\subsubsection}{0pt}{*0.6}{*0}
 \titleformat{\section}{\large\bfseries\uppercase}{}{}{\midrule}
 \titleformat*{\subsection}{\large\bfseries\scshape}
 
@@ -68,7 +68,12 @@
     \color{accent}
     Patricio Chamorro
   } \\[6pt]
-  {\color{gray}{\faCalendar}} 13/10/1989 \quad  
+  {
+    \fontsize{18}{12}
+    \fontseries{heavy}\selectfont
+    \color{accent}
+    Backend Developer
+  } \\[6pt]
   {\color{gray}{\faGlobe}} Quito, Ecuador \quad  
   \href{tel:+593991497323}{{\color{gray}{\faPhone}} +593991497323} \quad
   \href{mailto:patriciochamorrof@gmail.com}{{\color{gray}{\faEnvelope}} patriciochamorrof@gmail.com} \quad
@@ -79,11 +84,10 @@
 
 %====== ABOUT ======
 \section{About me}
-I have experience designing and building scalable applications. I have expertise in microservices architecture, clean code, CI/CD automation, testing, debugging, and application modernization.
-Experienced working in global remote teams, delivering high-quality, well-documented, and maintainable software.
-
+I have experience designing and developing scalable applications, with strong expertise in microservices architecture, clean coding practices, CI/CD automation, testing, debugging, and modernizing legacy systems.
+I have led technical initiatives to improve microservices built on an omnichannel architecture for core banking systems, ensuring performance, reliability, and maintainability. I’m accustomed to collaborating with distributed international teams.
 \subsection{Interests: }
-I'm looking for a company where I can leveare my all experience adquiered throuth all my professional career. I like to work in new challenges where I can demostrate that I can do it.
+I’m interested in embracing new challenges where I can apply my knowledge, acquire additional skills, and contribute to meaningful projects.
 
 %====== EXPERIENCE ======
 \section{Experience}
@@ -91,38 +95,52 @@ I'm looking for a company where I can leveare my all experience adquiered throut
 \subsection{WSO2 \rside{Quito, Ecuador (Remote-friendly)}}
 \subsubsection{Technical Account Manager / Software Engineer \rside{Oct 2022 -- Present}}
 \begin{itemize}
+  \item I had to reverse-engineer the architecture, document dependencies, identify risks.
+  \item Guide the transition of WSO2 platform from OpenShift 3 to OpenShift 4.  
   \item Provided technical solutions for WSO2 APIM, IS, EI, MB, ensuring stability and optimal performance.
-  \item Documented complex integration flows enabling migration from OpenShift 3 to OpenShift 4 with reduced risk.
   \item Improved API and identity platform reliability through debugging, tuning, and architectural recommendations.
   \item Collaborated with engineering, DevOps, and architecture teams to deliver scalable enterprise platforms.  
 \end{itemize}
 Tools: Python, Java, Spring, AWS, Azure, Openshift, Kubernetes
 
 \subsection{Tata Consultancy Services (TCS) \rside{Quito, Ecuador}}
-\subsubsection{Technical Lead / Backend Developer \rside{Jan 2014 -- Oct 2022}}
+\subsubsection{Technical Lead \rside{Dec 2021 -- Oct 2022}}
 \begin{itemize}
-  \item Designed and developed microservices and APIs using Java and .NET Core for high-traffic banking systems.
-  \item Built CI/CD pipelines using Jenkins and Azure DevOps, reducing deployment times significantly.
-  \item Led migration from monolithic systems to microservices-based architecture, improving performance and maintainability.
-  \item Conducted performance analysis, debugging, and root-cause investigation for enterprise applications.
+  \item Led performance and stability improvements on microservices platforms.
+  \item Conducted performance analysis, debugging, and root-cause investigation.
+  \item Create CI/CD pipelines for legacy services.  
 \end{itemize}
-Tools: C\#, Java, Python, Spring, Azure, Openshift, Scrum Methodology, Sql Server, Oracle, PostgreSQL, Dynatrace
-
-\subsection{Escuela Politécnica Nacional \rside{Quito, Ecuador}}
-\subsubsection{System Support Engineer \rside{Jul 2011 -- Dec 2013}}
+Tools: C\#, Java, Python, Spring, Azure, Openshift, Scrum Methodology, Sql Server, Oracle, PostgreSQL, Dynatrace.
+\subsubsection{Senior Backend Developer \rside{Jan 2017 -- Dec 2021}}
 \begin{itemize}
-  \item Coordinate activities with laboratory assistants.
-  \item Web server administration.
+  \item Analyzed, designed, and developed APIs for banking digital channels, using a microservices architecture.
+  \item Built CI/CD pipelines reducing deployment times significantly.
+  \item Led a team of ten to migrate and refactor a monolithic payments system, online and batch payment services.
+  \item Redesigned the system architecture into microservices.
+  \item Guide historical data migration and performed full database restructuring.  
 \end{itemize}
-Tools: Soft skills, Linux
+Tools: C\#, Java, Python, Spring, Azure, Jenkins, Scrum Methodology, Sql Server, Oracle, PostgreSQL, ELK
+\subsubsection{Junior Backend Developer \rside{Jan 2014 -- Jan 2017}}
+\begin{itemize}
+  \item Implemented delayed transfer and notification features for a core banking systems.
+  \item Built and enhanced monolithic services for bill payment processing.
+\end{itemize}
+Tools: C\#, Java, Scrum Methodology, Sql Server, Oracle
 
 
 %====== EDUCATION ======
 \section{Education}
 
-\subsection{Escuela Politécnica Nacional \aux{B.S. in Systems Engineering} \rside{2013}}
+\subsection{Escuela Politécnica Nacional \aux{B.S. in Systems Engineering} \rside{2008 -- 2013}}
 \begin{itemize}
   \item Focus on software engineering, distributed systems, and operating systems.
+\end{itemize}
+
+%====== Languages ======
+\section{Languages}
+\begin{itemize}
+  \item Spanish — Native
+  \item English — B2 (Upper-intermediate)
 \end{itemize}
 
 %====== CERTIFICATIONS ======
